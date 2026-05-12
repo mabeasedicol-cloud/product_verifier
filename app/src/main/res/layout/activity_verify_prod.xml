@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center"
+    android:background="@drawable/bac">
+
+    <!-- Centered content container -->
+    <LinearLayout
+        android:layout_width="339dp"
+        android:layout_height="717dp"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <!-- ViewFlipper for image slider -->
+        <ViewFlipper
+            android:id="@+id/imageSlider"
+            android:layout_width="wrap_content"
+            android:layout_height="500dp"
+            android:autoStart="true"
+            android:flipInterval="2500"
+            android:inAnimation="@android:anim/slide_in_left"
+            android:outAnimation="@android:anim/slide_out_right" />
+
+        <!-- Horizontal LinearLayout for camera and upload icons -->
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textAlignment="center"
+            android:textSize="15dp" />
+        <TextView
+            android:id="@+id/textView8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Scan or Upload"
+            android:textAlignment="center"
+            android:textSize="15dp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/cameraIcon"
+                android:layout_width="104dp"
+                android:layout_height="61dp"
+                android:layout_marginEnd="16dp"
+                android:contentDescription="Camera Icon"
+                android:src="@drawable/c" />
+
+            <ImageView
+                android:id="@+id/uploadIcon"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:contentDescription="Upload Image"
+                android:focusable="true"
+                android:src="@drawable/upload" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="" />
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="NOTICE: This product being listed was obtained from the FDA database, where it was referenced as an FDA-approved product."
+            android:textAlignment="center"
+            android:textSize="17dp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</LinearLayout>
